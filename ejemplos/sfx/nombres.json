@@ -1,0 +1,17 @@
+{
+ "_nota": "Nombres cortos de efectos. pico = segundo del golpe máximo; null = lo mide ritmo.py.",
+ "sonidos": {
+  "pop": {
+   "archivo": "pop.wav",
+   "pico": null
+  },
+  "whoosh": {
+   "archivo": "whoosh.wav",
+   "pico": null
+  },
+  "golpe": {
+   "archivo": "golpe.wav",
+   "pico": null
+  }
+ }
+}
